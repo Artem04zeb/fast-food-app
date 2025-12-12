@@ -280,7 +280,7 @@ export default function CartPage() {
 
       {/* Итого и оплата - показываем только если есть товары в текущей корзине */}
       {items.length > 0 && (
-        <div className="fixed bottom-0 left-0 right-0 px-4 py-4" style={{ background: '#121816', borderTop: '1px solid #1B2A24' }}>
+        <div className="fixed bottom-4 left-0 right-0 px-4 py-4" style={{ background: '#121816', borderTop: '1px solid #1B2A24' }}>
           <div className="flex items-center justify-between mb-3">
             <span className="text-lg" style={{ color: '#C9D2CD' }}>Итого:</span>
             <span className="text-2xl font-bold" style={{ color: '#27E08A' }}>{formatPrice(totalPrice)}</span>
@@ -350,7 +350,7 @@ export default function CartPage() {
       )}
 
       {/* Навигация */}
-      <div className={`fixed ${items.length > 0 ? 'bottom-20' : 'bottom-0'} left-0 right-0 px-4 py-2 flex gap-3`} style={{ background: '#121816', borderTop: '1px solid #1B2A24' }}>
+      <div className={`fixed ${items.length > 0 ? 'bottom-24' : 'bottom-4'} left-0 right-0 px-4 py-2 flex gap-3`} style={{ background: '#121816', borderTop: '1px solid #1B2A24' }}>
         <button
           onClick={() => router.push('/client/menu')}
           className="flex-1 py-2 rounded-lg font-medium"

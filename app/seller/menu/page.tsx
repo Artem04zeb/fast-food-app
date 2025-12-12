@@ -278,7 +278,7 @@ export default function SellerMenuPage() {
       </div>
 
       {/* Навигация */}
-      <div className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-3 flex gap-3">
+      <div className="fixed bottom-4 left-0 right-0 bg-white border-t border-gray-200 px-4 py-3 flex gap-3">
         <button
           onClick={() => router.push('/seller/orders')}
           className="flex-1 bg-gray-100 text-gray-700 py-2 rounded-lg font-medium transition-colors hover:bg-gray-200"

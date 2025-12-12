@@ -19,7 +19,7 @@ const CartButton = () => {
   return (
     <button
       onClick={() => router.push('/client/cart')}
-      className="fixed bottom-0 left-0 right-0 py-4 px-4 flex items-center justify-between z-50"
+      className="fixed bottom-4 left-0 right-0 py-4 px-4 flex items-center justify-between z-50"
       style={{ 
         background: gradients.primary, 
         color: colors.bg,

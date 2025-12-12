@@ -165,7 +165,7 @@ export default function MenuItemPage() {
         </div>
       </div>
 
-      <div className="fixed bottom-0 left-0 right-0 px-4 py-4" style={{ background: colors.surface, borderTop: `1px solid ${colors.border}` }}>
+      <div className="fixed bottom-4 left-0 right-0 px-4 py-4" style={{ background: colors.surface, borderTop: `1px solid ${colors.border}` }}>
         <div className="flex items-center justify-between mb-3">
           <span style={{ color: colors.text }}>Итого:</span>
           <span className="text-2xl font-bold" style={{ color: colors.primary }}>{formatPrice(totalPrice, menuItem.currency)}</span>

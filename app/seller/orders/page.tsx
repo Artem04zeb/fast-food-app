@@ -616,7 +616,7 @@ export default function SellerOrdersPage() {
       </div>
 
       {/* Навигация */}
-      <div className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-3 flex gap-3">
+      <div className="fixed bottom-4 left-0 right-0 bg-white border-t border-gray-200 px-4 py-3 flex gap-3">
         <button
           onClick={() => router.push('/seller/orders')}
           className="flex-1 bg-blue-500 text-white py-2 rounded-lg font-medium"

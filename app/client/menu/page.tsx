@@ -99,7 +99,7 @@ export default function MenuPage() {
       />
 
       {/* Навигация */}
-      <div className="fixed bottom-0 left-0 right-0 px-4 py-3 flex gap-3 z-40" style={{ background: colors.surface, borderTop: `1px solid ${colors.border}` }}>
+      <div className="fixed bottom-4 left-0 right-0 px-4 py-3 flex gap-3 z-40" style={{ background: colors.surface, borderTop: `1px solid ${colors.border}` }}>
         <button
           onClick={() => router.push('/client/menu')}
           className="flex-1 py-2 rounded-lg font-medium"
