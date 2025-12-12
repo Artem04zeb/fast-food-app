@@ -1,0 +1,19 @@
+{
+    "colors": {
+      "bg": "#0B0F0D",
+      "surface": "#121816",
+      "border": "#1B2A24",
+      "text": "#C9D2CD",
+      "textStrong": "#F2F6F4",
+      "primary": "#27E08A",
+      "danger": "#FF5A4E"
+    },
+    "gradients": {
+      "bg": "linear-gradient(180deg, #0B0F0D 0%, #121816 100%)",
+      "primary": "linear-gradient(135deg, #27E08A 0%, #1FBF75 100%)"
+    },
+    "effects": {
+      "primaryGlow": "0 0 0 1px rgba(39,224,138,0.25), 0 0 12px rgba(39,224,138,0.35)"
+    }
+  }
+  

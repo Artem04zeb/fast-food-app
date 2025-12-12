@@ -1,0 +1,408 @@
+{
+    "restaurant": {
+      "id": 1,
+      "name": "Кафе \"Ещё\"",
+      "address": "Ленинский проспект, 4с1А",
+      "studentDiscountPercent": 10
+    },
+    "categories": [
+      {
+        "id": 1,
+        "name": "Блюда из яиц",
+        "slug": "eggs",
+        "description": "Подаются с авокадо, помидорами, маринованными огурцами и салатом айсберг, хлебом и напитком, входят бесплатные допы.",
+        "items": [
+          {
+            "id": 101,
+            "name": "Яичница с томатами",
+            "price": 420,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 102,
+            "name": "Яичница с вялеными томатами",
+            "price": 440,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 103,
+            "name": "ШакШука с соевым мясом на масле",
+            "price": 460,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 104,
+            "name": "ШакШука с грибами и сливочным соусом",
+            "price": 480,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 105,
+            "name": "ШакШука с соте из баклажанов и томатов",
+            "price": 480,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 106,
+            "name": "Суп Лао Цзы",
+            "price": 390,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 107,
+            "name": "Салат с авокадо",
+            "price": 450,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Рис / лапша",
+        "slug": "rice_noodles",
+        "description": "Подаются с авокадо, помидорами, салатом айсберг и бесплатными допами.",
+        "items": [
+          {
+            "id": 201,
+            "name": "Блюдо из риса/лапши (S)",
+            "base": "на выбор: белый рис, рис басмати, удон, соба, фунчоза, рисовая лапша, капеллини",
+            "size": "S",
+            "price": 390,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "hot_extras",
+                "name": "Горячие добавки",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 3,
+                "options": [
+                  { "id": "extra_mushrooms_cream", "name": "Грибы в сливочном соусе", "priceDelta": 0 },
+                  { "id": "extra_soy_meat", "name": "Жареное соевое мясо", "priceDelta": 0 },
+                  { "id": "extra_eggplant_sote", "name": "Соте из баклажанов и томатов", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 202,
+            "name": "Блюдо из риса/лапши (M)",
+            "base": "на выбор: белый рис, рис басмати, удон, соба, фунчоза, рисовая лапша, капеллини",
+            "size": "M",
+            "price": 440,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "hot_extras",
+                "name": "Горячие добавки",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 3,
+                "options": [
+                  { "id": "extra_mushrooms_cream", "name": "Грибы в сливочном соусе", "priceDelta": 0 },
+                  { "id": "extra_soy_meat", "name": "Жареное соевое мясо", "priceDelta": 0 },
+                  { "id": "extra_eggplant_sote", "name": "Соте из баклажанов и томатов", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 203,
+            "name": "Блюдо из риса/лапши (L)",
+            "base": "на выбор: белый рис, рис басмати, удон, соба, фунчоза, рисовая лапша, капеллини",
+            "size": "L",
+            "price": 500,
+            "currency": "RUB",
+            "optionGroups": [
+              {
+                "id": "hot_extras",
+                "name": "Горячие добавки",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 3,
+                "options": [
+                  { "id": "extra_mushrooms_cream", "name": "Грибы в сливочном соусе", "priceDelta": 0 },
+                  { "id": "extra_soy_meat", "name": "Жареное соевое мясо", "priceDelta": 0 },
+                  { "id": "extra_eggplant_sote", "name": "Соте из баклажанов и томатов", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "free_extras",
+                "name": "Бесплатные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "free_jalapeno", "name": "Маринованный халапеньо", "priceDelta": 0 },
+                  { "id": "free_chili", "name": "Чили перец свежий красный", "priceDelta": 0 },
+                  { "id": "free_fried_onion", "name": "Фри лук", "priceDelta": 0 },
+                  { "id": "free_pickled_onion", "name": "Лук, кинза и порей", "priceDelta": 0 },
+                  { "id": "free_oil_mix", "name": "Масло со специями", "priceDelta": 0 }
+                ]
+              },
+              {
+                "id": "paid_extras",
+                "name": "Платные допы",
+                "type": "multi_select",
+                "minSelections": 0,
+                "maxSelections": 5,
+                "options": [
+                  { "id": "extra_cheese_mozzarella", "name": "Сыр моцарелла", "priceDelta": 60 },
+                  { "id": "extra_cheese_adige", "name": "Сыр адыгейский", "priceDelta": 60 },
+                  { "id": "extra_bacon", "name": "Жареное мясо/бекон", "priceDelta": 60 }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
